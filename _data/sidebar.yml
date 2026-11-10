@@ -6,10 +6,12 @@ professional:
     external: true
 
 projects:
-  - title: "Honors Thesis"
-    url: "honors_thesis.html"
+  - title: "Master's Thesis"
+    url: "ma_thesis.html"
   - title: "NLP4SG Beyond ACL"
     url: "https://github.com/asl7168/nlp4sg_beyond_acl"
+  - title: "Honors Thesis"
+    url: "honors_thesis.html"
   - title: "Craigslist Housing Scraper"
     url: "https://github.com/asl7168/craigslist_housing"
     external: true

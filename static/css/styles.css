@@ -8,6 +8,8 @@
     --white: #DCDCDC;
     --hyperPink: #FF00F3;
     --hyperPurple: #AE6CFF;
+    --desktop-min-width: 65%;
+    --desktop-max-width: 1000px;
 }
 
 .hidden {
@@ -51,8 +53,8 @@ div.wrapper {
     main {
         margin-left: max(15%, 215px);
         margin-top: 0px;
-        min-width: 65%;
-        max-width: 1000px;
+        min-width: var(--desktop-min-width);
+        max-width: var(--desktop-max-width);
     }
 }
 
@@ -62,13 +64,18 @@ main {
     text-align: justify;
 }
 
-main.cv {
+main.document { 
     max-width: 100%;
 }
 
-main.cv .pdf {
-    height: 100vh;
-    /* Make the PDF take up the full height of the viewport */
+main.document *:not(.pdf) { 
+    min-width: var(--desktop-min-width);
+    max-width: var(--desktop-max-width);
+}
+
+main.document .pdf {
+    height: 95vh;
+    /* Make the PDF take up (roughly) the full height of the viewport */
 }
 
 main h1 {
